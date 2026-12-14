@@ -1,7 +1,7 @@
 # Sistemas Operativos — Modern Operating Systems (5.ª Edición)
 
-# Compendio de estudio en español basado en *Modern Operating Systems* (5.ª Edición) de **Andrew S. Tanenbaum** y **Herbert Bos**.
-# Elaborado a partir de resúmenes propios de materias universitarias y secciones resumidas y estructuradas con herramientas de IA.
+* Compendio de estudio en español basado en *Modern Operating Systems* (5.ª Edición) de **Andrew S. Tanenbaum** y **Herbert Bos**.
+* Elaborado a partir de resúmenes propios de materias universitarias y secciones resumidas y estructuradas con herramientas de IA.
 ---
 
 ## Qué incluye este material
