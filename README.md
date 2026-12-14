@@ -24,7 +24,7 @@ El material **moderniza** incorporando estándares actuales:
 
 ---
 
-## 📚 Índice de capítulos
+## Índice de capítulos
 
 1. **Introducción:** Historia, hardware, llamadas al sistema y estructuras de kernel.
 2. **Procesos e Hilos:** Hilos, servidores por eventos, sincronización, IPC (RCU, semáforos) y planificación.
