@@ -20,7 +20,7 @@ El material **moderniza** incorporando estándares actuales:
 * **Linux:** Nuevos planificadores (**EEVDF**), gestión de memoria (**SLUB**, 5 niveles), E/S multihilo (**`blk-mq`**) y aislamiento de procesos (**`namespaces`**, **`seccomp-bpf`**).
 * **Android:** APIs modernas (**WorkManager**, `memfd`), arquitectura modular (**Project Treble**) y cifrado/arranque seguro (**FBE**, **AVB**, **TrustZone**).
 * **Windows 11:** Cambios en el kernel (**HAL** fusionada, **ARM64EC**), subsistemas (**WSL 2**, baja de **WSA**) y seguridad basada en hipervisor (**VBS/HVCI**, **CET**).
-* **Seguridad y Hardware:** Mitigaciones contra vulnerabilidades de CPU (**Spectre/Meltdown**), protección de memoria (**PAC/MTE**, **`Safe-Linking`**) y arranque medido (**TPM 2.0**, **IOMMU**).
+* **Seguridad y Hardware:** Mitigaciones de CPU y canales laterales (**Spectre/Meltdown**, **KPTI**, **Retpoline**, **Evict+Time**), proteccion de memoria (**PAC/MTE**, **Intel CET**, **SMEP/SMAP**, **TEEs**, **`Safe-Linking`**) y arranque medido/E/S (**TPM 2.0**, **IOMMU** contra ataques **DMA**).
 * **General:** Almacenamiento flash (**NVMe**, **F2FS**), virtualización ligera (**Firecracker**, **gVisor**, **SR-IOV**), notación **IEC** y protocolos web modernos (**HTTPS**, **HTTP/3**).
 
 
